@@ -1,0 +1,32 @@
+/* Mirror Market booth: one centred 1280x720 stage on a deep plum wall. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 38%, #3d2a5c 0%, #241a33 62%, #171021 100%);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+#booth {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+}
+
+#stage {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px rgba(255, 217, 138, 0.35);
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
